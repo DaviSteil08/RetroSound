@@ -1,46 +1,44 @@
-# 💿 RetroSound — Boutique de Vinis & Vitrolas
+# RetroSound
 
-> **"O som analógico nunca sai de moda."**
+Uma vitrine conceitual de discos e toca-discos, desenhada como uma loja clássica: tons de creme, vinho e madeira, capas em destaque e um vinil que gira lentamente na sala de escuta.
 
-A **RetroSound** não é apenas um e-commerce; é uma homenagem à experiência tátil e emocional de ouvir um disco de vinil. Este projeto foi desenvolvido para transpor a atmosfera de uma loja underground de Nova York e o aconchego de um café de jazz diretamente para o ambiente digital.
+## Demonstração
 
----
+https://davisteil08.github.io/RetroSound/
 
-## 🎨 A Alma do Projeto (Direção de Arte)
+## O que você encontra
 
-O maior desafio deste projeto foi equilibrar a **nostalgia vintage** com a **performance moderna**. Cada pixel foi pensado para transmitir sofisticação e exclusividade.
+- Página inicial com seleção de quatro itens e navegação por coleção.
+- Páginas de detalhe carregadas a partir do identificador do álbum na URL.
+- Layout adaptável a telas grandes e pequenas, com movimento reduzido quando essa preferência está ativa.
 
-### Identidade Visual
-- **Paleta de Cores:** Fundo em `Café Profundo (#0d0c0b)`, contrastando com o `Ouro Envelhecido (#c5a059)` e o `Bege Vintage (#e8e3d9)`.
-- **Tipografia:** - *Playfair Display:* Para títulos, evocando a elegância das revistas de arte clássicas.
-  - *Lora:* Para o corpo do texto, garantindo uma leitura confortável, quente e acolhedora.
-- **Texturas e Iluminação:** Uso de gradientes suaves e overlays escuros para criar profundidade e um clima intimista.
+Este é um projeto de interface para portfólio. Os preços e produtos são conteúdo demonstrativo; não há carrinho, checkout ou processamento de pedidos.
 
----
+## Tecnologias
 
-## 🛠️ Tecnologias & Craftsmanship
+- HTML5, CSS3 e JavaScript.
+- Bootstrap 5 para estrutura responsiva e navegação.
+- Google Fonts e Font Awesome para tipografia e ícones.
 
-Para dar vida a essa visão, utilizei um stack focado em robustez e refinamento visual:
+## Executar localmente
 
-- **Bootstrap 5:** Utilizado como base estrutural para garantir um layout responsivo e organizado.
-- **HTML5 Semântico:** Estrutura focada em acessibilidade e SEO.
-- **CSS3 Customizado:** Sobrescrita total dos padrões de fábrica do Bootstrap para criar uma identidade visual única e artesanal.
-- **Font Awesome:** Ícones minimalistas para navegação intuitiva.
-- **Google Fonts:** Tipografia selecionada para reforçar o branding.
+Clone o repositório e inicie um servidor estático na pasta do projeto:
 
----
+```bash
+git clone https://github.com/DaviSteil08/RetroSound.git
+cd RetroSound
+python -m http.server 8000
+```
 
-## ✨ Destaques de UX/UI
+Abra http://localhost:8000. Também é possível abrir `index.html` diretamente, mas o servidor local representa melhor o ambiente publicado.
 
-- **Hero Section Imersiva:** Um convite visual que define o tom da marca logo no primeiro contato.
-- **Product Cards Premium:** Efeitos de hover sofisticados (elevação e iluminação suave) que simulam a interação física com o produto.
-- **Hierarquia Visual Forte:** Espaçamentos generosos que permitem ao usuário "respirar" enquanto explora a coleção.
-- **Responsividade Total:** Uma experiência fluida, do desktop ao mobile, mantendo a elegância em qualquer tela.
+## Estrutura
 
----
+- `index.html`: página inicial e acervo.
+- `detalhe.html`: página de produto; `product.js` escolhe o álbum pela URL.
+- `style.css`: estilos e comportamento responsivo.
+- `images/`: capas e imagens do projeto.
 
-## 🚀 Como Visualizar
+## Autor
 
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/DaviSteil08/retrosound.git](https://github.com/DaviSteil08/retrosound.git)
+Davi Steil · [GitHub](https://github.com/DaviSteil08) · [LinkedIn](https://www.linkedin.com/in/davi-steil-8a3026309)
